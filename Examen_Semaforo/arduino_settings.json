@@ -1,0 +1,23 @@
+{
+  "baud": "115200",
+  "board_type": "Arduino Mega",
+  "com_port": "/dev/ttyUSB0",
+  "dns": "8.8.8.8",
+  "gateway": "192.168.1.1",
+  "ip": "192.168.1.195",
+  "last_modified": 1764435314.6927395,
+  "mac": "0xDE, 0xAD, 0xBE, 0xEF, 0xDE, 0xAD",
+  "mb_serial": false,
+  "mb_tcp": false,
+  "pwd": "password",
+  "serial_iface": "Serial",
+  "slaveid": "1",
+  "ssid": "",
+  "subnet": "255.255.255.0",
+  "tcp_iface": "WiFi",
+  "txpin": "-1",
+  "user_ain": "",
+  "user_aout": "",
+  "user_din": "21, 20, 19, 18",
+  "user_dout": "2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, A0, A1"
+}

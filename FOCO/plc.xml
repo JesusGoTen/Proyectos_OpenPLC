@@ -1,0 +1,766 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project xmlns="http://www.plcopen.org/xml/tc6_0201" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:ns1="http://www.plcopen.org/xml/tc6_0201">
+  <fileHeader companyName="Desconocido" productName="Sin nombre" productVersion="1" creationDateTime="2025-09-24T18:18:36"/>
+  <contentHeader name="Sin nombre" modificationDateTime="2025-11-01T13:27:51">
+    <coordinateInfo>
+      <fbd>
+        <scaling x="10" y="10"/>
+      </fbd>
+      <ld>
+        <scaling x="10" y="10"/>
+      </ld>
+      <sfc>
+        <scaling x="10" y="10"/>
+      </sfc>
+    </coordinateInfo>
+  </contentHeader>
+  <types>
+    <dataTypes/>
+    <pous>
+      <pou name="program0" pouType="program">
+        <interface>
+          <localVars>
+            <variable name="FOCO" address="%QX0.0">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+          </localVars>
+          <localVars>
+            <variable name="FOCO1">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="FOCO2">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+          </localVars>
+          <localVars>
+            <variable name="IN" address="%IX0.0">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="IN1" address="%IX0.1">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+          </localVars>
+          <localVars>
+            <variable name="M1">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="M2">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="M3">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="M4">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="X1">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+          </localVars>
+        </interface>
+        <body>
+          <LD>
+            <leftPowerRail localId="1" width="10" height="210">
+              <position x="150" y="30"/>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="20"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="110"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="190"/>
+              </connectionPointOut>
+            </leftPowerRail>
+            <contact localId="2" negated="false" width="21" height="20">
+              <position x="180" y="40"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="1">
+                  <position x="180" y="50"/>
+                  <position x="160" y="50"/>
+                </connection>
+                <connection refLocalId="1">
+                  <position x="180" y="50"/>
+                  <position x="160" y="50"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>IN</variable>
+            </contact>
+            <contact localId="3" negated="false" width="21" height="20">
+              <position x="180" y="130"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="1">
+                  <position x="180" y="140"/>
+                  <position x="160" y="140"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>IN</variable>
+            </contact>
+            <contact localId="4" negated="true" width="21" height="20">
+              <position x="240" y="40"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="2">
+                  <position x="240" y="50"/>
+                  <position x="201" y="50"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>FOCO1</variable>
+            </contact>
+            <coil localId="5" negated="false" width="21" height="20">
+              <position x="320" y="210"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="15">
+                  <position x="320" y="220"/>
+                  <position x="280" y="220"/>
+                  <position x="280" y="260"/>
+                  <position x="261" y="260"/>
+                </connection>
+                <connection refLocalId="30">
+                  <position x="320" y="220"/>
+                  <position x="261" y="220"/>
+                </connection>
+                <connection refLocalId="30">
+                  <position x="320" y="220"/>
+                  <position x="261" y="220"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>FOCO1</variable>
+            </coil>
+            <contact localId="6" negated="false" width="21" height="20">
+              <position x="240" y="80"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="2">
+                  <position x="240" y="90"/>
+                  <position x="220" y="90"/>
+                  <position x="220" y="50"/>
+                  <position x="201" y="50"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M1</variable>
+            </contact>
+            <contact localId="7" negated="false" width="21" height="20">
+              <position x="240" y="170"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="3">
+                  <position x="240" y="180"/>
+                  <position x="220" y="180"/>
+                  <position x="220" y="140"/>
+                  <position x="201" y="140"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M2</variable>
+            </contact>
+            <contact localId="8" negated="false" width="21" height="20" executionOrderId="0">
+              <position x="240" y="130"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="3">
+                  <position x="240" y="140"/>
+                  <position x="201" y="140"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>FOCO1</variable>
+            </contact>
+            <contact localId="9" negated="true" width="21" height="20">
+              <position x="290" y="40"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="4">
+                  <position x="290" y="50"/>
+                  <position x="261" y="50"/>
+                </connection>
+                <connection refLocalId="6">
+                  <position x="290" y="50"/>
+                  <position x="280" y="50"/>
+                  <position x="280" y="90"/>
+                  <position x="261" y="90"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M2</variable>
+            </contact>
+            <contact localId="10" negated="true" width="21" height="20">
+              <position x="290" y="130"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="8">
+                  <position x="290" y="140"/>
+                  <position x="261" y="140"/>
+                </connection>
+                <connection refLocalId="7">
+                  <position x="290" y="140"/>
+                  <position x="280" y="140"/>
+                  <position x="280" y="180"/>
+                  <position x="261" y="180"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M1</variable>
+            </contact>
+            <coil localId="11" negated="false" width="21" height="20">
+              <position x="330" y="40"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="9">
+                  <position x="330" y="50"/>
+                  <position x="311" y="50"/>
+                </connection>
+                <connection refLocalId="9">
+                  <position x="330" y="50"/>
+                  <position x="311" y="50"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M1</variable>
+            </coil>
+            <coil localId="12" negated="false" width="21" height="20">
+              <position x="330" y="130"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="10">
+                  <position x="330" y="140"/>
+                  <position x="311" y="140"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M2</variable>
+            </coil>
+            <contact localId="15" negated="false" width="21" height="20">
+              <position x="240" y="250"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="31">
+                  <position x="240" y="260"/>
+                  <position x="220" y="260"/>
+                  <position x="220" y="220"/>
+                  <position x="201" y="220"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>FOCO1</variable>
+            </contact>
+            <rightPowerRail localId="16" width="10" height="210">
+              <position x="370" y="30"/>
+              <connectionPointIn>
+                <relPosition x="0" y="20"/>
+                <connection refLocalId="11">
+                  <position x="370" y="50"/>
+                  <position x="351" y="50"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="110"/>
+                <connection refLocalId="12">
+                  <position x="370" y="140"/>
+                  <position x="351" y="140"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="190"/>
+                <connection refLocalId="5">
+                  <position x="370" y="220"/>
+                  <position x="341" y="220"/>
+                </connection>
+                <connection refLocalId="20">
+                  <position x="370" y="220"/>
+                  <position x="355" y="220"/>
+                  <position x="355" y="260"/>
+                  <position x="341" y="260"/>
+                </connection>
+              </connectionPointIn>
+            </rightPowerRail>
+            <contact localId="30" negated="false" width="21" height="20">
+              <position x="240" y="210"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="31">
+                  <position x="240" y="220"/>
+                  <position x="201" y="220"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M1</variable>
+            </contact>
+            <contact localId="31" negated="true" width="21" height="20">
+              <position x="180" y="210"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="1">
+                  <position x="180" y="220"/>
+                  <position x="160" y="220"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M2</variable>
+            </contact>
+            <contact localId="14" negated="false" width="21" height="20" executionOrderId="0">
+              <position x="420" y="40"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="55">
+                  <position x="420" y="50"/>
+                  <position x="400" y="50"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>IN1</variable>
+            </contact>
+            <contact localId="17" negated="false" width="21" height="20" executionOrderId="0">
+              <position x="420" y="130"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="55">
+                  <position x="420" y="140"/>
+                  <position x="400" y="140"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>IN1</variable>
+            </contact>
+            <contact localId="18" negated="true" width="21" height="20" executionOrderId="0">
+              <position x="480" y="40"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="14">
+                  <position x="480" y="50"/>
+                  <position x="441" y="50"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>FOCO2</variable>
+            </contact>
+            <coil localId="19" negated="false" width="21" height="20" executionOrderId="0">
+              <position x="570" y="210"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="39">
+                  <position x="570" y="220"/>
+                  <position x="501" y="220"/>
+                </connection>
+                <connection refLocalId="43">
+                  <position x="570" y="220"/>
+                  <position x="520" y="220"/>
+                  <position x="520" y="260"/>
+                  <position x="501" y="260"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>FOCO2</variable>
+            </coil>
+            <contact localId="23" negated="false" width="21" height="20" executionOrderId="0">
+              <position x="480" y="80"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="14">
+                  <position x="480" y="90"/>
+                  <position x="460" y="90"/>
+                  <position x="460" y="50"/>
+                  <position x="441" y="50"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M3</variable>
+            </contact>
+            <contact localId="24" negated="false" width="21" height="20" executionOrderId="0">
+              <position x="480" y="170"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="17">
+                  <position x="480" y="180"/>
+                  <position x="460" y="180"/>
+                  <position x="460" y="140"/>
+                  <position x="441" y="140"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M4</variable>
+            </contact>
+            <contact localId="25" negated="false" width="21" height="20" executionOrderId="0">
+              <position x="480" y="130"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="17">
+                  <position x="480" y="140"/>
+                  <position x="441" y="140"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>FOCO2</variable>
+            </contact>
+            <contact localId="26" negated="true" width="21" height="20" executionOrderId="0">
+              <position x="540" y="40"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="18">
+                  <position x="540" y="50"/>
+                  <position x="501" y="50"/>
+                </connection>
+                <connection refLocalId="23">
+                  <position x="540" y="50"/>
+                  <position x="520" y="50"/>
+                  <position x="520" y="90"/>
+                  <position x="501" y="90"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M4</variable>
+            </contact>
+            <contact localId="27" negated="true" width="21" height="20" executionOrderId="0">
+              <position x="540" y="130"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="25">
+                  <position x="540" y="140"/>
+                  <position x="501" y="140"/>
+                </connection>
+                <connection refLocalId="24">
+                  <position x="540" y="140"/>
+                  <position x="520" y="140"/>
+                  <position x="520" y="180"/>
+                  <position x="501" y="180"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M3</variable>
+            </contact>
+            <coil localId="28" negated="false" width="21" height="20" executionOrderId="0">
+              <position x="580" y="40"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="26">
+                  <position x="580" y="50"/>
+                  <position x="561" y="50"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M3</variable>
+            </coil>
+            <coil localId="29" negated="false" width="21" height="20" executionOrderId="0">
+              <position x="580" y="130"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="27">
+                  <position x="580" y="140"/>
+                  <position x="561" y="140"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M4</variable>
+            </coil>
+            <rightPowerRail localId="32" width="10" height="210" executionOrderId="0">
+              <position x="620" y="30"/>
+              <connectionPointIn>
+                <relPosition x="0" y="20"/>
+                <connection refLocalId="28">
+                  <position x="620" y="50"/>
+                  <position x="601" y="50"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="110"/>
+                <connection refLocalId="29">
+                  <position x="620" y="140"/>
+                  <position x="601" y="140"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointIn>
+                <relPosition x="0" y="190"/>
+                <connection refLocalId="19">
+                  <position x="620" y="220"/>
+                  <position x="591" y="220"/>
+                </connection>
+                <connection refLocalId="13">
+                  <position x="620" y="220"/>
+                  <position x="601" y="220"/>
+                  <position x="601" y="260"/>
+                  <position x="591" y="260"/>
+                </connection>
+              </connectionPointIn>
+            </rightPowerRail>
+            <contact localId="39" negated="false" width="21" height="20" executionOrderId="0">
+              <position x="480" y="210"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="42">
+                  <position x="480" y="220"/>
+                  <position x="441" y="220"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M3</variable>
+            </contact>
+            <contact localId="42" negated="true" width="21" height="20">
+              <position x="420" y="210"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="55">
+                  <position x="420" y="220"/>
+                  <position x="400" y="220"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>M4</variable>
+            </contact>
+            <contact localId="43" negated="false" width="21" height="20">
+              <position x="480" y="250"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="42">
+                  <position x="480" y="260"/>
+                  <position x="460" y="260"/>
+                  <position x="460" y="220"/>
+                  <position x="441" y="220"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>FOCO2</variable>
+            </contact>
+            <leftPowerRail localId="55" width="10" height="210">
+              <position x="390" y="30"/>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="20"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="110"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="10" y="190"/>
+              </connectionPointOut>
+            </leftPowerRail>
+            <leftPowerRail localId="56" width="20" height="90">
+              <position x="300" y="290"/>
+              <connectionPointOut formalParameter="">
+                <relPosition x="20" y="20"/>
+              </connectionPointOut>
+              <connectionPointOut formalParameter="">
+                <relPosition x="20" y="70"/>
+              </connectionPointOut>
+            </leftPowerRail>
+            <contact localId="57" negated="false" width="21" height="20">
+              <position x="370" y="300"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="56">
+                  <position x="370" y="310"/>
+                  <position x="320" y="310"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>FOCO1</variable>
+            </contact>
+            <contact localId="58" negated="false" width="21" height="20">
+              <position x="370" y="350"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="56">
+                  <position x="370" y="360"/>
+                  <position x="320" y="360"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>FOCO2</variable>
+            </contact>
+            <coil localId="59" negated="false" width="21" height="20">
+              <position x="460" y="300"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="57">
+                  <position x="460" y="310"/>
+                  <position x="391" y="310"/>
+                </connection>
+                <connection refLocalId="58">
+                  <position x="460" y="310"/>
+                  <position x="425" y="310"/>
+                  <position x="425" y="360"/>
+                  <position x="391" y="360"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>FOCO</variable>
+            </coil>
+            <rightPowerRail localId="60" width="10" height="40">
+              <position x="520" y="290"/>
+              <connectionPointIn>
+                <relPosition x="0" y="20"/>
+                <connection refLocalId="59">
+                  <position x="520" y="310"/>
+                  <position x="481" y="310"/>
+                </connection>
+              </connectionPointIn>
+            </rightPowerRail>
+            <coil localId="13" negated="false" width="21" height="20" executionOrderId="0">
+              <position x="570" y="250"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="39">
+                  <position x="570" y="260"/>
+                  <position x="520" y="260"/>
+                  <position x="520" y="220"/>
+                  <position x="501" y="220"/>
+                </connection>
+                <connection refLocalId="43">
+                  <position x="570" y="260"/>
+                  <position x="501" y="260"/>
+                </connection>
+                <connection refLocalId="43">
+                  <position x="570" y="260"/>
+                  <position x="501" y="260"/>
+                </connection>
+                <connection refLocalId="39">
+                  <position x="570" y="260"/>
+                  <position x="550" y="260"/>
+                  <position x="550" y="220"/>
+                  <position x="501" y="220"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>FOCO1</variable>
+            </coil>
+            <coil localId="20" negated="false" width="21" height="20" executionOrderId="0">
+              <position x="320" y="250"/>
+              <connectionPointIn>
+                <relPosition x="0" y="10"/>
+                <connection refLocalId="30">
+                  <position x="320" y="260"/>
+                  <position x="280" y="260"/>
+                  <position x="280" y="220"/>
+                  <position x="261" y="220"/>
+                </connection>
+                <connection refLocalId="15">
+                  <position x="320" y="260"/>
+                  <position x="261" y="260"/>
+                </connection>
+                <connection refLocalId="15">
+                  <position x="320" y="260"/>
+                  <position x="261" y="260"/>
+                </connection>
+                <connection refLocalId="15">
+                  <position x="320" y="260"/>
+                  <position x="261" y="260"/>
+                </connection>
+                <connection refLocalId="30">
+                  <position x="320" y="260"/>
+                  <position x="300" y="260"/>
+                  <position x="300" y="220"/>
+                  <position x="261" y="220"/>
+                </connection>
+              </connectionPointIn>
+              <connectionPointOut>
+                <relPosition x="21" y="10"/>
+              </connectionPointOut>
+              <variable>FOCO2</variable>
+            </coil>
+          </LD>
+        </body>
+      </pou>
+    </pous>
+  </types>
+  <instances>
+    <configurations>
+      <configuration name="Config0">
+        <resource name="Res0">
+          <task name="task0" priority="0" interval="T#20ms">
+            <pouInstance name="instance0" typeName="program0"/>
+          </task>
+        </resource>
+      </configuration>
+    </configurations>
+  </instances>
+</project>

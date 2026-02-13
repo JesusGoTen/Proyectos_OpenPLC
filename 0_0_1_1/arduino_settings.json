@@ -1,0 +1,23 @@
+{
+  "baud": "115200",
+  "board_type": "Arduino Uno",
+  "com_port": "COM3",
+  "dns": "8.8.8.8",
+  "gateway": "192.168.1.1",
+  "ip": "192.168.1.4",
+  "last_modified": 1764710252.6330302,
+  "mac": "f2:48:19:00:64:d2",
+  "mb_serial": true,
+  "mb_tcp": false,
+  "pwd": "gpon0081bd",
+  "serial_iface": "Serial",
+  "slaveid": "0",
+  "ssid": "",
+  "subnet": "255.255.255.0",
+  "tcp_iface": "WiFi",
+  "txpin": "-1",
+  "user_ain": "",
+  "user_aout": "",
+  "user_din": "2",
+  "user_dout": "3, 4, 5, 6, 7, 8,9, 10, 11, 12, 13, A0, A1, A2, A3, A4, A5"
+}
